@@ -116,6 +116,7 @@ payload:
   - DOMAIN-KEYWORD,ouo
   - DOMAIN-KEYWORD,embyplus
   - DOMAIN-KEYWORD,embyplus.org
+  - PROCESS-NAME,HillsPlayer.exe
   - PROCESS-NAME,electron.exe
   - PROCESS-NAME,mpv.exe
   - PROCESS-NAME,RodelPlayer.UI.exe
